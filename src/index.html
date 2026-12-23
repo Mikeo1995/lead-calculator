@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Will Google ads pay off</title>
+<meta name="claude:search" content="A profit calculator for plumbing and HVAC contractors. Pick a state and a job type to load average prices and lead costs, change what is different, and watch leads flow through a leaking pipe into a bucket with a break-even line. Tap to fix the leaks and see what better call answering and quote follow-up are worth. Also: ad ROI calculator, lead funnel calculator, cost per customer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf9f6,#0a2029);--card:light-dark(#fff,#10303c);--ink:light-dark(#14171a,#f4f2ed);--soft:light-dark(#4d5a60,#b4c4c9);--line:light-dark(#d9d8d2,#2b4b57);--navy:#0e3744;--go:#c9410f;--track:light-dark(#dfe4e3,#2b4b57);--fill:light-dark(#0e3744,#7cc7de)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,p,fieldset{margin:0;padding:0;border:0}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+h2,legend{font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.2;padding:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid #ff824a;outline-offset:2px}
+.wrap{max-width:1160px;margin:auto;padding:0 max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:clamp(28px,5vw,56px) 0 clamp(22px,3vw,36px)}
+header p{color:var(--soft);font-size:18px;margin-top:12px;max-width:52ch}
+</style>
+<div class="wrap">
+<header>
+<h1>Will Google ads make you money?</h1>
+<p>Pick your state and a job. We fill in the averages, you change what's different. No email needed.</p>
+</header>
+<style>
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(24px,4vw,56px);align-items:start;padding-bottom:40px}
+.q{display:grid;gap:34px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{min-height:46px;padding:0 16px;border-radius:23px;border:1.5px solid var(--line);background:var(--card);font-weight:600;transition:background .15s,color .15s}
+.chips button:hover{border-color:var(--fill)}
+.chips [aria-pressed=true]{background:var(--fill);border-color:var(--fill);color:light-dark(#fff,#0a2029)}
+.two button{flex:1 1 175px;border-radius:12px;padding:12px 16px;text-align:left;line-height:1.3;display:flex;flex-direction:column;justify-content:flex-start}
+.two [hidden]{display:none}
+.two small{display:block;font-size:14px;font-weight:400;opacity:.85}
+.f{margin-top:18px}
+.sel{position:relative;margin-top:14px}.sel::after{content:"";position:absolute;right:20px;top:19px;width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+select{appearance:none;-webkit-appearance:none;width:100%;height:52px;padding:0 44px 0 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:600 17px Archivo,Arial,sans-serif;cursor:pointer}
+#again{justify-self:start;min-height:44px;padding:0;border:0;background:none;font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-top:-20px}
+#tot{margin-top:14px;font-size:17px;line-height:1.4}#tot b{font-size:20px}
+#f-sp .top{display:none}
+.sides{display:flex;justify-content:space-between;gap:16px;line-height:1.3}.sides div:last-child{text-align:right}
+.sides span{display:block;font-weight:600}.sides b{display:block;font-size:30px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.sides small{font-variant-numeric:tabular-nums}
+.sides i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;background:var(--fill)}.sides div:last-child i{background:#ff824a}
+#r-sp{height:56px}#r-sp::-webkit-slider-runnable-track{height:26px;border-radius:8px;background:linear-gradient(90deg,var(--fill) var(--p),#ff824a var(--p))}#r-sp::-moz-range-track{height:26px;border-radius:8px;background:linear-gradient(90deg,var(--fill) var(--p),#ff824a var(--p))}
+#r-sp::-webkit-slider-thumb{width:40px;height:40px;margin-top:-7px;border:3px solid #0e3744;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e3744' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/24px no-repeat}#r-sp::-moz-range-thumb{width:34px;height:34px;border:3px solid #0e3744;background:#fff}
+#tip{margin-top:8px;color:var(--soft);font-size:15px;line-height:1.45}#tip a{color:var(--ink);font-weight:600}
+#stl{margin-top:14px;display:grid;gap:8px;line-height:1.4}#stl b{display:block;font-size:17px}#stl small{color:var(--soft);font-size:14px}
+.src button{border:0;background:none;padding:6px 4px;margin:-6px 0;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top label{font-weight:500}
+.f small{display:block;color:var(--soft);font-size:14px;line-height:1.35}
+.num{flex:none;display:flex;align-items:center;gap:2px;height:46px;width:112px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-weight:700;font-size:18px}
+.num:focus-within{border-color:#ff824a}
+.num input{width:100%;border:0;background:none;outline:0;text-align:right;font-variant-numeric:tabular-nums;appearance:textfield;-moz-appearance:textfield}
+.num input::-webkit-inner-spin-button{display:none}
+input[type=range]{appearance:none;-webkit-appearance:none;display:block;width:100%;height:44px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--fill) var(--p),var(--track) var(--p))}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--fill) var(--p),var(--track) var(--p))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:#fff;border:7px solid var(--go)}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:7px solid var(--go)}
+details{border-top:1.5px solid var(--line);padding-top:4px}
+summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;font-weight:400}
+details[open] summary::after{content:"\2212"}
+</style>
+<main>
+<section class="q" aria-label="Your numbers">
+<div><h2><label for="st">Where do you work?</label></h2><div class="sel"><select id="st"></select></div><div id="stl" aria-live="polite"></div></div>
+<fieldset><legend>What work do you want more of?</legend><div class="chips" id="jobs"></div></fieldset>
+<div><h2>What does one job look like?</h2><div id="g1"></div></div>
+<div><h2>Pick a plan</h2><div class="chips two" id="plans"></div></div>
+<div><h2>What would you put into ads?</h2><div class="chips two" id="chs"></div><div id="g2"></div><p id="tip" hidden>Not sure how to split it? The right mix depends on your area and the jobs you want. Call or text <a href="tel:+12672344130">(267) 234-4130</a> and we'll work it out together.</p><p id="tot"></p></div>
+<details id="more"><summary>Fine-tune the details</summary><div id="g3"></div></details>
+<button id="again">Start over</button>
+</section>
+<style>
+.out{position:sticky;top:20px;background:var(--navy);color:#fff;border-radius:20px;padding:24px 24px 26px}
+.big{font-size:clamp(30px,4.4vw,38px);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.up{color:#6fe39a}.down{color:#ff8f85}
+.why{color:#c8d8dc;margin-top:8px;min-height:3em}
+#pipe{display:block;width:100%;max-width:420px;margin:10px auto 4px}
+#pipe text{font-family:Archivo,Arial,sans-serif;fill:#fff}
+.n{font-size:38px;font-weight:700}.t{font-size:17px;fill:#c8d8dc!important}.lk{font-size:17px;font-weight:600;fill:#ffb08a!important}
+.drop{animation:fall 1.5s cubic-bezier(.5,0,.9,.5) infinite}
+@keyframes fall{0%{transform:translate(0,0);opacity:0}12%{opacity:1}80%{opacity:1}100%{transform:translate(16px,62px);opacity:0}}
+.flow{stroke-dasharray:14 26;animation:run 1s linear infinite}
+@keyframes run{to{stroke-dashoffset:-40}}
+#lvl{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.ovh{color:#c8d8dc;font-size:14px;margin-top:6px}.mid{text-align:center;margin-top:8px}
+.sms{display:flex;align-items:center;justify-content:center;min-height:58px;margin-top:16px;border-radius:29px;background:var(--go);color:#fff;font-weight:700;font-size:18px;text-decoration:none}.sms:hover{background:#b0370b}
+.fix{display:grid;gap:8px;margin-top:10px}
+.fix button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:9px 16px;border-radius:12px;border:1.5px solid #4b7480;background:#174655;color:#fff;text-align:left;line-height:1.25;font-weight:600}
+.fix button:hover{border-color:#fff}
+.fix small{display:block;font-weight:400;font-size:14px;color:#c8d8dc}
+.fix b{flex:none;color:#ffb08a;font-variant-numeric:tabular-nums}
+.fix [aria-pressed=true]{background:#fff;color:#0e3744;border-color:#fff}
+.fix [aria-pressed=true] small{color:#41606a}.fix [aria-pressed=true] b{color:#a8340a}
+.bar{display:none}
+@media(min-width:861px){#pipe{max-width:330px}}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.out{position:static;margin-inline:-4px;padding:22px 18px}
+.bar{display:flex;position:sticky;bottom:0;z-index:2;margin:0 calc(-1*max(16px,4vw));padding:12px max(16px,4vw) calc(12px + env(safe-area-inset-bottom,0px));background:var(--navy);color:#fff;border:0;border-top:1px solid #4b7480;width:calc(100% + 2*max(16px,4vw));justify-content:space-between;align-items:center;gap:12px;font-weight:700;font-size:18px;text-align:left}
+.bar span:last-child{flex:none;font-size:15px;font-weight:500;text-decoration:underline;text-underline-offset:3px}}
+</style>
+<section class="out" id="result" aria-label="Your result">
+<div aria-live="polite" aria-atomic="true"><p class="big" id="big"></p><p class="why" id="why"></p></div>
+<p class="ovh">Our fee is already taken out. Overhead and taxes aren't, like your truck, insurance and gas.</p>
+<p class="ovh" id="mix"></p>
+<svg id="pipe" viewBox="0 0 420 580" role="img" aria-label=""></svg>
+<div class="fix" id="fix"></div>
+<a class="sms" id="sms" href="sms:+12672344130">Text my numbers to Mike</a>
+<p class="ovh mid">Mike runs the ads at Paid Ads for Plumbers. This opens a text to (267) 234-4130 with your numbers filled in.</p>
+</section>
+</main>
+<button class="bar" id="bar"><span id="barv"></span><span id="barl">See why</span></button>
+</div>
+<style>
+.cta{background:var(--go);color:#fff;padding:clamp(30px,5vw,52px) 0}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:22px 48px;align-items:center;justify-content:space-between}
+.cta h2{font-size:clamp(26px,3.6vw,36px);max-width:18ch}
+.cta p{margin-top:8px;max-width:46ch}
+.act{display:flex;flex-wrap:wrap;gap:10px}
+.act>*{min-height:52px;padding:0 22px;border-radius:26px;display:flex;align-items:center;font-weight:700;text-decoration:none;border:2px solid #fff;background:none;color:#fff}
+.act a{background:#fff;color:#8f2c08}
+footer{padding:14px 0 40px;font-size:15px;color:var(--soft)}
+footer details{border:0}footer li{margin:6px 0}footer ul{margin:0;padding-left:20px;max-width:75ch}
+</style>
+<section class="cta"><div class="wrap">
+<div><h2>Want a second set of eyes on this?</h2><p>Call or text Mike at Paid Ads for Plumbers. If the numbers say ads aren't worth it yet, he'll tell you.</p></div>
+<div class="act"><a href="tel:+12672344130">(267) 234-4130</a><button id="copy">Copy my results</button></div>
+</div></section>
+<footer><div class="wrap">
+<details><summary>Where the starting numbers come from</summary><ul>
+<li>These are estimates, not a promise. Your results depend on your area, your reviews and how you handle calls.</li>
+<li><b>Job prices:</b> Angi's 2026 national averages, which are what homeowners report paying. AC repair uses its average for all HVAC repairs. <a href="https://www.angi.com/articles/plumber-cost.htm">Plumbing</a>, <a href="https://www.angi.com/articles/how-much-does-installing-new-ac-cost.htm">AC</a></li>
+<li><b>State price adjustment:</b> the U.S. Bureau of Economic Analysis price index for 2024. It covers all living costs, not plumbing and HVAC alone. <a href="https://www.bea.gov/data/consumer-spending/state">BEA</a></li>
+<li><b>Your job costs:</b> 45% of the price for repairs and water heaters, 60% for bigger installs. These come from common industry margin targets, so your real costs may be higher.</li>
+<li><b>Local Services lead costs:</b> June 2026 medians of $71 for plumbing and $59 for HVAC, adjusted by state. 22 states had enough leads to measure. The rest use their region, and we chose which region each state belongs to. State figures cover all home services. <a href="https://adgenius.com/research/google-local-services-ads-cost-benchmark/">AdGenius benchmark</a></li>
+<li><b>Search ads lead costs and booking rates:</b> SearchLight national figures from early 2026, by type of work. They aren't adjusted by state. AC figures are from January, outside cooling season. <a href="https://searchlightdigital.io/what-is-a-good-cost-per-lead-for-hvac-google-ads/">HVAC</a>, <a href="https://searchlightdigital.io/plumbing-google-ads-cost-per-lead/">plumbing</a></li>
+<li><b>Using both:</b> the 70/30 split is only a starting point, not a recommendation for your shop. Results are added up from each type of ad.</li>
+<li><b>Booked jobs you win:</b> worked out from those reports, not measured directly.</li>
+<li><b>The job mix:</b> for water heaters, sewer lines, AC replacements and furnaces, we figure half the callers want that job and the rest turn into a smaller repair you still get paid for. That half-and-half split is our own estimate, not measured data. You can change it under "Fine-tune the details".</li>
+</ul></details>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),usd=n=>'$'+Math.abs(Math.round(n)).toLocaleString('en-US'),near=n=>usd(Math.abs(n)<100?Math.round(n/5)*5:Math.round(n/10)*10);
+const JOBS={drain:['Drain cleaning',246,.45,'p',166,43,44],repair:['Plumbing repair',341,.45,'p',161,42,44],heater:['Water heater',1349,.45,'p',256,43,44],sewer:['Sewer line',3319,.6,'p',166,43,44],acfix:['AC repair',350,.45,'h',231,37,49],ac:['AC replacement',5978,.6,'h',157,24,49],furnace:['Furnace',4814,.6,'h',354,43,49]};
+const LSA={p:[71,43,51],h:[59,41,51]},REG={West:85,Southwest:72,Southeast:72,Northeast:62,Midwest:62};
+const ST={};`AL Alabama 88.8 Southeast|AK Alaska 102.4 West|AZ Arizona 100.7 Southwest 84|AR Arkansas 86.9 Southeast|CA California 110.7 West 78|CO Colorado 103.1 West 87|CT Connecticut 103.6 Northeast|DE Delaware 99.8 Northeast|DC Washington_DC 109.9 Northeast|FL Florida 103.4 Southeast 81|GA Georgia 96.3 Southeast 68|HI Hawaii 110.0 West|ID Idaho 95.5 West|IL Illinois 100.0 Midwest 59|IN Indiana 93.3 Midwest 75|IA Iowa 87.8 Midwest|KS Kansas 90.1 Midwest|KY Kentucky 90.2 Southeast|LA Louisiana 88.2 Southeast|ME Maine 97.1 Northeast|MD Maryland 105.0 Northeast|MA Massachusetts 105.8 Northeast|MI Michigan 96.2 Midwest 57|MN Minnesota 98.6 Midwest 70|MS Mississippi 87.0 Southeast|MO Missouri 90.8 Midwest 64|MT Montana 94.6 West|NE Nebraska 90.1 Midwest|NV Nevada 100.0 West|NH New_Hampshire 104.2 Northeast|NJ New_Jersey 108.8 Northeast 65|NM New_Mexico 92.2 Southwest|NY New_York 107.9 Northeast 54|NC North_Carolina 94.3 Southeast 78|ND North_Dakota 89.0 Midwest|OH Ohio 92.8 Midwest 67|OK Oklahoma 87.8 Southwest 61|OR Oregon 103.4 West|PA Pennsylvania 97.6 Northeast 64|RI Rhode_Island 102.3 Northeast|SC South_Carolina 93.7 Southeast 84|SD South_Dakota 88.6 Midwest|TN Tennessee 91.9 Southeast 64|TX Texas 97.1 Southwest 72|UT Utah 98.9 West|VT Vermont 98.0 Northeast|VA Virginia 101.1 Southeast 58|WA Washington 107.0 West 89|WV West_Virginia 89.5 Southeast|WI Wisconsin 94.1 Midwest 53|WY Wyoming 92.7 West`.split('|').forEach(x=>{const [k,n,p,g,c]=x.split(' ');ST[k]={n:n.replace(/_/g,' '),p:+p/100,g,c:c?+c:0}});
+const rd=n=>n<1000?Math.round(n/5)*5:Math.round(n/10)*10;
+const avg=s=>{const j=JOBS[s.job],t=ST[s.st],L=LSA[j[3]],l=s.ch!=='search',price=rd(j[1]*(t?t.p:1));const c1=l?Math.round(L[0]*(t?(t.c||REG[t.g])/70:1)):j[4];let book=l?L[1]:j[5],win=l?L[2]:j[6];
+if(s.ch==='both'){const a=s.sp/(has(s,'cpl')?s.cpl:c1),b=(100-s.sp)/(has(s,'cpl2')?s.cpl2:j[4]),q=a*L[1]+b*j[5];book=Math.round(q/(a+b));win=Math.round((a*L[1]*L[2]+b*j[5]*j[6])/q)}
+return{price,cost:rd((has(s,'price')?s.price:price)*j[2]),cpl:c1,cpl2:j[4],sp:70,book,win,ad:s.plan==='big'?3000:CH[s.ch][2],fee:PL[s.plan][1],mx:50,mx2:50}};
+const has=(s,k)=>s.e.split(',').includes(k),mark=k=>{if(!has(S,k))S.e+=','+k},unmark=(...ks)=>{S.e=S.e.split(',').filter(x=>x&&!ks.includes(x)).join(',')},fillin=()=>{const a=avg(S);for(const k in a)if(!has(S,k))S[k]=a[k];};
+const from=k=>{const t=ST[S.st],j=JOBS[S.job];return{price:t?'National average, adjusted for '+t.n+' prices':'National average',cost:'Parts and labor, including your own time',cpl2:'National average for this kind of work',sp:'',cpl:S.ch==='search'?'National average for this kind of work':t?(t.c?'Based on '+t.n+' lead costs':'Based on the '+t.g+' region'):'National median',book:'National average, out of every 100 leads',win:'National estimate, out of every 100 you book',ad:'Starting point, paid to Google',fee:PL[S.plan][0]+' price',mx:'Our estimate, not data',mx2:'Our estimate, not data'}[k]};
+const CH={lsa:['Local Services Ads','You show at the top of Google and pay when someone contacts you',800,250],search:['Search ads','You pick the exact jobs to show up for and pay when someone clicks',2000,600],both:['Both','Everyday calls plus the exact jobs you want',2000,600]};
+const PL={calls:['Just Calls',250,'Local Services Ads only'],engine:['The Call Engine',600,'Local Services and Search'],big:['Big Jobs',1000,'Built around bigger installs']};
+const F={
+price:['g1','What you charge','','$',50,50000,10],
+cost:['g1','What it costs you','','$',0,50000,10],
+ad:['g2','Monthly ad budget','','$',200,6000,50],
+sp:['g2','Share for Local Services Ads','','%',0,100,5],
+cpl:['g3','Cost per lead','','$',20,400,1],
+cpl2:['g3','Cost per Search lead','','$',20,400,1],
+mx:['g3','Local Services callers who want this job','','%',0,100,5],
+mx2:['g3','Search callers who want this job','','%',0,100,5],
+fee:['g3','Monthly management fee','','$',0,2000,10],
+book:['g3','Leads you book','','%',5,95,1],
+win:['g3','Booked jobs you win','','%',5,100,1]};
+const BASE={job:'heater',ch:'lsa',plan:'calls',st:'US',e:'',price:1350,cost:610,ad:800,fee:250,cpl:71,cpl2:256,sp:70,book:43,win:51,mx:50,mx2:50};
+let S={...BASE},R={};
+const clean=o=>{const r={...BASE};if(o)for(const k in r)if(typeof o[k]===typeof r[k]&&(typeof r[k]!=='number'||isFinite(o[k])))r[k]=o[k];if(!JOBS[r.job])r.job='heater';if(!CH[r.ch])r.ch='lsa';if(!ST[r.st])r.st='US';if(!PL[r.plan]||(r.ch==='lsa')!==(r.plan==='calls'))r.plan=r.ch==='lsa'?'calls':'engine';for(const k in F)r[k]=Math.min(F[k][5]*10,Math.max(k==='cpl'||k==='ad'||k==='book'||k==='win'||k==='cpl2'?1:0,r[k]));r.book=Math.min(100,r.book);r.win=Math.min(100,r.win);r.sp=Math.min(100,r.sp);r.mx=Math.min(100,r.mx);r.mx2=Math.min(100,r.mx2);return r};
+$('st').innerHTML='<option value="US">National average</option>'+Object.entries(ST).sort((a,b)=>a[1].n<b[1].n?-1:1).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('');
+$('plans').innerHTML=Object.entries(PL).map(([k,v])=>`<button data-k="${k}">${v[0]}<small>$${v[1].toLocaleString('en-US')} a month</small><small>${v[2]}</small></button>`).join('');
+$('jobs').innerHTML=Object.entries(JOBS).map(([k,v])=>`<button data-k="${k}">${v[0]}</button>`).join('');
+$('chs').innerHTML=Object.entries(CH).map(([k,v])=>`<button data-k="${k}">${v[0]}<small>${v[1]}</small></button>`).join('');
+for(const k in F){const [g,l,h,u,lo,hi,st]=F[k];$(g).insertAdjacentHTML('beforeend',`<div class="f" id="f-${k}"><div class="top"><div><label for="n-${k}">${l}</label><small class="src" id="s-${k}"></small></div><div class="num">${u==='$'?'$':''}<input type="number" inputmode="numeric" id="n-${k}" min="${lo}" max="${hi}">${u==='%'?'%':''}</div></div><input type="range" id="r-${k}" aria-label="${l}" min="${lo}" max="${hi}" step="${st}"></div>`)}
+$('f-sp').insertAdjacentHTML('afterbegin','<div class="sides"><div><span><i></i>Local Services</span><b id="sa"></b><small id="sal"></small></div><div><span><i></i>Search ads</span><b id="sb"></b><small id="sbl"></small></div></div>');
+const SMALL={heater:'repair',sewer:'repair',ac:'acfix',furnace:'acfix'};
+const mini=s=>{const k=SMALL[s.job];if(!k)return null;const t=ST[s.st],j=JOBS[k],price=rd(j[1]*(t?t.p:1)),cost=rd(price*j[2]);return{k,price,cost,m:price-cost}};
+const calc=s=>{const two=s.ch==='both',lA=two?s.ad*s.sp/100/s.cpl:(s.ch==='lsa'?s.ad/s.cpl:0),lB=two?s.ad*(1-s.sp/100)/s.cpl2:(s.ch==='search'?s.ad/s.cpl:0),l=lA+lB,b=l*s.book/100,p=b*s.win/100,t=s.ad+s.fee,m=s.price-s.cost,sm=mini(s);
+let pb=p,ps=0,m2=0;if(sm){const f=l>0?(lA*s.mx/100+lB*s.mx2/100)/l:s.mx/100;pb=p*f;ps=p-pb;m2=sm.m}
+const gross=pb*m+ps*m2;return{l,b,p,pb,ps,t,m,m2,sm,gross,ma:p>0?gross/p:m,c:t/p,net:gross-t}};
+const cnt=n=>n<.95?'<1':String(Math.round(n));
+const gap=(a,b)=>{const x=Math.round(a)-Math.round(b);return x<1?'A few':x};
+function pipe(r){
+const W=100,w1=W,w2=Math.max(12,W*S.book/100),w3=Math.max(7,w2*S.win/100),X=210;
+const seg=(e)=>{const a=w1/2+e,b=w2/2+e,c=w3/2+e;return`M${X-a} 0V128C${X-a} 156 ${X-b} 150 ${X-b} 178V262C${X-b} 290 ${X-c} 284 ${X-c} 312V384H${X+c}V312C${X+c} 284 ${X+b} 290 ${X+b} 262V178C${X+b} 150 ${X+a} 156 ${X+a} 128V0Z`};
+const leak=(y,x,f)=>Array.from({length:Math.max(1,Math.round(f*7))},(_,i)=>`<path class="drop" style="animation-delay:${-i*.31}s" d="M${x+(i%3)*7} ${y+(i%2)*8}q7 10 0 14q-7 -4 0 -14z" fill="#8fd6ec"/>`).join('');
+const clamp=(y,w)=>`<rect x="${X-w/2-15}" y="${y}" width="${w+30}" height="26" rx="5" fill="#ff824a"/><circle cx="${X-w/2-6}" cy="${y+13}" r="4" fill="#0e3744"/><circle cx="${X+w/2+6}" cy="${y+13}" r="4" fill="#0e3744"/>`;
+const lev=r.gross<=0?0:Math.max(0,Math.min(1,r.gross/(2*r.t))),dy=136*(1-lev),bk=S.book>=60,wn=S.win>=70;
+$('pipe').innerHTML=`<defs><clipPath id="bc"><path d="M114 432H306L290 568H130Z"/></clipPath></defs>
+<path d="${seg(10)}" fill="#b9c9cd"/><path d="${seg(10)}" fill="#7e979e" clip-path="inset(0 0 0 50%)" opacity=".45"/><path d="${seg(0)}" fill="#3aa6c9"/>
+<path class="flow" d="M${X-w1*.24} 0V120M${X+w1*.2} 8V126" stroke="#a9e2f3" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path class="flow" d="M${X} 180V380" stroke="#a9e2f3" stroke-width="${Math.min(5,w3*.4)}" stroke-linecap="round" fill="none"/>
+${[[34,w1],[206,w2],[338,w3]].map(([y,w])=>`<rect x="${X-w/2-16}" y="${y}" width="${w+32}" height="17" rx="4" fill="#dbe5e7"/>`).join('')}
+<rect x="${X-w3/2}" y="384" width="${w3}" height="${48+dy}" fill="#3aa6c9"/>
+<path d="M114 432H306L290 568H130Z" fill="#1c4d5d"/>
+<g clip-path="url(#bc)"><rect x="${X-w3/2}" y="430" width="${w3}" height="140" fill="#3aa6c9"/><g id="lvl" style="transform:translateY(${dy}px)"><rect x="100" y="432" width="220" height="150" fill="#3aa6c9"/><rect x="100" y="432" width="220" height="6" fill="#a9e2f3"/></g></g>
+<path d="M114 432L130 568H290L306 432" fill="none" stroke="#dbe5e7" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 500H308" stroke="#ff824a" stroke-width="4" stroke-dasharray="9 7"/>
+${bk?clamp(140,(w1+w2)/2):leak(142,X+(w1+w2)/4+14,1-S.book/100)}
+${wn?clamp(275,(w2+w3)/2):leak(277,X+(w2+w3)/4+14,(1-S.win/100)*.8)}
+<text class="n" x="8" y="82">${cnt(r.l)}</text><text class="t" x="8" y="106">leads</text>
+<text class="n" x="8" y="230">${cnt(r.b)}</text><text class="t" x="8" y="254">jobs booked</text>
+<text class="n" x="8" y="362">${cnt(r.p)}</text><text class="t" x="8" y="386">paid jobs</text>
+<text class="lk" x="306" y="160">${gap(r.l,r.b)} don't</text><text class="lk" x="306" y="181">book</text>
+<text class="lk" x="306" y="294">${gap(r.b,r.p)} pick</text><text class="lk" x="306" y="315">someone else</text>
+<text class="lk" x="322" y="496">Break-</text><text class="lk" x="322" y="516">even</text>`;
+$('pipe').setAttribute('aria-label',`Pipe diagram: about ${cnt(r.l)} leads, ${cnt(r.b)} booked jobs and ${cnt(r.p)} paid jobs a month. The bucket is ${r.net>=0?'above':'below'} the break-even line.`)}
+const NOUN={drain:'a drain cleaning',repair:'a plumbing repair',heater:'a water heater',sewer:'a sewer line',acfix:'an AC repair',ac:'an AC replacement',furnace:'a furnace'};
+const JOBL={drain:'drain cleaning',repair:'plumbing repair',heater:'water heater',sewer:'sewer line',acfix:'AC repair',ac:'AC replacement',furnace:'furnace'};
+const pl=(n,w)=>n<.95?'under one '+w:Math.round(n)===1?'1 '+w:Math.round(n)+' '+w+'s';
+function place(){
+const t=ST[S.st];$('st').value=S.st;
+if(!t){$('stl').innerHTML='<small>Pick your state and we\'ll show what leads and jobs go for there.</small>';return}
+const h=avg({...S,e:''}),n=avg({...S,e:'',st:'US'}),near2=(a,b)=>Math.abs(a/b-1)<.02,lsa=S.ch!=='search',W=S.ch==='both'?'Local Services leads':'Leads';
+const line=(a,b,lo,hi,eq,what)=>near2(a,b)?`<p><b>${eq}</b>About ${usd(a)} ${what}.</p>`:`<p><b>${a<b?lo:hi}</b>About ${usd(a)} ${what}. The national average is ${usd(b)}.</p>`;
+$('stl').innerHTML=(lsa?line(h.cpl,n.cpl,W+' cost less here',W+' cost more here',W+' cost about average here','each time someone contacts you'):`<p><b>Leads cost about ${usd(n.cpl)} each</b>That's the national average. We don't have Search ads costs by state.</p>`)
++line(h.price,n.price,'Customers pay a little less here','Customers pay a little more here','Customers pay about average here','for '+NOUN[S.job])
++(S.ch==='both'?`<small>Search leads use the national average, about ${usd(h.cpl2)} each.</small>`:'')
++(lsa&&!t.c?`<small>${S.ch==='both'?'Local Services lead cost':'Lead cost'} is the average for the ${t.g}. We don't have enough leads from ${t.n} yet.</small>`:'')}
+function draw(){
+fillin();place();
+for(const k in F){const x=$('s-'+k),y=k!=='sp'&&has(S,k),v=y?'1':'0'+from(k);if(x.dataset.v!==v){x.dataset.v=v;x.textContent=y?'Your number. ':from(k);if(y){const b=document.createElement('button');b.type='button';b.textContent='Use average';b.setAttribute('aria-label','Use average for '+F[k][1]);b.onclick=()=>{unmark(k);draw();$('n-'+k).focus({preventScroll:true})};x.append(b)}}}
+const two=S.ch==='both';$('f-sp').hidden=$('f-cpl2').hidden=$('tip').hidden=!two;document.querySelector('label[for=n-cpl]').textContent=two?'Cost per Local Services lead':'Cost per lead';
+const bigjob=!!SMALL[S.job];$('f-mx').hidden=!bigjob||S.ch==='search';$('f-mx2').hidden=!bigjob||S.ch==='lsa';
+document.querySelector('label[for=n-mx]').textContent='Local Services callers who want '+NOUN[S.job];document.querySelector('label[for=n-mx2]').textContent='Search callers who want '+NOUN[S.job];
+if(two){const A=S.ad*S.sp/100,B=S.ad-A,la=A/S.cpl,lb=B/S.cpl2,w=(d,n,sh)=>`${sh}% of budget, ${d?'about '+cnt(n):'0'} lead${d&&Math.round(n)<=1?'':'s'}`;
+$('sa').textContent=usd(A);$('sb').textContent=usd(B);$('sal').textContent=w(A,la,S.sp);$('sbl').textContent=w(B,lb,100-S.sp);
+$('r-sp').setAttribute('aria-valuetext',`${usd(A)} to Local Services, ${usd(B)} to Search ads`)}
+const r=R=calc(S),up=r.net>=0;
+for(const k in F){const n=$('n-'+k),g=$('r-'+k);const c=k==='price'||k==='cost';if(document.activeElement!==n)n.value=S[k];if(c){g.min=0;g.max=1000;g.step=5}const pos=c?Math.min(1000,Math.sqrt(S[k]/F[k][5])*1000):S[k];if(!c||document.activeElement!==g||Math.abs(g.value-pos)>12)g.value=pos;if(c)g.setAttribute('aria-valuetext',usd(S[k]));g.style.setProperty('--p',Math.max(0,Math.min(100,(g.value-g.min)/(g.max-g.min)*100))+'%')}
+for(const [id,v] of [['jobs',S.job],['chs',S.ch],['plans',S.plan]])for(const b of $(id).children)b.setAttribute('aria-pressed',b.dataset.k===v);
+for(const b of $('chs').children)b.hidden=(b.dataset.k==='lsa')!==(S.plan==='calls');
+const even=Math.abs(r.net)<50,head=r.m<=0?'You lose money on every job':even?'You\'d about break even':up?`You could make about ${near(r.net)} a month`:`You could lose about ${near(r.net)} a month`;
+$('big').textContent=head;const tone=r.m<=0?'down':even?'':up?'up':'down';$('big').className='big '+tone;$('barv').className=tone;
+const clr=r.sm?`about ${usd(r.ma)} on an average job`:`${usd(r.m)} on the job`;
+$('why').textContent=r.m<=0?'What it costs you is as much as what you charge, so more calls won\'t help yet. Double-check those two numbers.':up||even?`Each new customer costs about ${near(r.c)} to win. You clear ${clr}.`:`Each customer costs about ${near(r.c)} to win, but you only clear ${clr}. ${calc({...S,book:Math.max(60,S.book),win:Math.max(70,S.win)}).net>0?'Fixing the two leaks below could turn that around.':'At these numbers, ads probably aren\'t your best move yet. Bigger jobs or repeat customers would have to make up the difference.'}`;
+$('barv').textContent=r.m<=0?'Losing on every job':even?'About break-even':(up?'+':'\u2212')+near(r.net)+' a month';
+pipe(r);
+$('mix').textContent=r.sm&&r.p>=.5&&r.m>0?`Not every caller wants the big job. This works out to about ${pl(r.pb,JOBL[S.job]+' job')} and ${pl(r.ps,JOBL[r.sm.k]+' job')} a month, at about ${usd(r.sm.price)} for the repair. You can change that split under "Fine-tune the details".`:'';
+$('sms').textContent=up&&r.m>0?'Text my numbers to Mike':'Ask Mike if it\'s worth it';
+$('tot').innerHTML=`${usd(S.ad)} to Google + ${usd(S.fee)} to us = <b>${usd(r.t)} a month</b>`;
+$('sms').href='sms:+12672344130?&body='+encodeURIComponent(`Hey Mike, I ran my numbers on your calculator. ${ST[S.st]?ST[S.st].n+'. ':''}${JOBS[S.job][0]} at ${usd(S.price)}, ${usd(S.ad)} a month in ${two?`ads (${S.sp}% Local Services, ${100-S.sp}% Search)`:CH[S.ch][0]}.${r.sm?` Figuring about ${pl(r.pb,JOBL[S.job]+' job')} and ${pl(r.ps,JOBL[r.sm.k]+' job')} a month.`:''} Plan: ${PL[S.plan][0]}. It says ${r.m<=0?'I lose money on every job':even?"I'd about break even":`I could ${up?'make':'lose'} about ${near(r.net)} a month`}. Can we talk?`);
+const g=(k,v)=>{const d=calc({...S,[k]:v}).net-r.net;return r.m>0&&d>=5?'+'+near(d)+'/mo':''};
+$('f1').setAttribute('aria-pressed',S.book>=60);$('f2').setAttribute('aria-pressed',S.win>=70);
+$('f1b').textContent=S.book>=60?'Fixed':g('book',60);$('f2b').textContent=S.win>=70?'Fixed':g('win',70);
+try{localStorage.setItem('leadmath',JSON.stringify(S))}catch(e){}
+}
+$('fix').innerHTML='<button id="f1"><span>What if you caught more calls?<small>Someone answers while you\'re on a job. 6 in 10 leads book.</small></span><b id="f1b"></b></button><button id="f2"><span>What if you followed up on quotes?<small>A quick text the next day. You win 7 in 10.</small></span><b id="f2b"></b></button>';
+const patch=(k,o,v)=>()=>{if(S[k]>=v)unmark(k);else{S[k]=v;mark(k)}draw()};
+$('f1').onclick=patch('book','b0',60);$('f2').onclick=patch('win','w0',70);
+$('st').onchange=e=>{S.st=e.target.value;draw()};
+$('plans').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;if((k==='calls')!==(S.ch==='lsa')){S.ch=k==='calls'?'lsa':'both';unmark('cpl','cpl2','sp','book','win')}S.plan=k;unmark('ad','fee');draw()};
+$('jobs').onclick=e=>{const b=e.target.closest('button');if(b){S.job=b.dataset.k;unmark('price','cost','cpl','cpl2','book','win','mx','mx2');draw()}};
+$('chs').onclick=e=>{const b=e.target.closest('button');if(b){S.ch=b.dataset.k;if(S.ch==='lsa')S.plan='calls';else if(S.plan==='calls')S.plan='engine';unmark('ad','fee','cpl','cpl2','sp','book','win');draw()}};
+for(const k in F){
+$('r-'+k).oninput=e=>{let v=+e.target.value;if(k==='price'||k==='cost'){v=F[k][5]*(v/1000)**2;const q=v<1000?10:v<10000?50:250;v=Math.max(F[k][4],Math.round(v/q)*q)}S[k]=v;mark(k);draw()};
+$('n-'+k).oninput=e=>{const v=parseFloat(e.target.value);if(isFinite(v)&&v>=(k==='ad'?50:F[k][4])&&v<=F[k][5]*(F[k][3]==='$'?10:1)&&(k!=='win'||v<=100)&&(k!=='sp'||v<=100)&&(k!=='book'||v<=100)){S[k]=v;mark(k);draw()}};
+$('n-'+k).onblur=e=>{const v=parseFloat(e.target.value),u=F[k][3]==='$';if(isFinite(v)){const c=Math.min(u?F[k][5]*10:100,Math.max(k==='ad'?50:F[k][4],v));if(c!==S[k]){S[k]=c;mark(k)}}draw()};$('n-'+k).onfocus=e=>e.target.select()}
+$('again').onclick=()=>{S={...BASE};draw();$('st').focus({preventScroll:true});scrollTo({top:0})};
+$('bar').onclick=()=>$('result').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+let seen=false;const io=new IntersectionObserver(([e])=>{seen=e.isIntersecting;$('bar').style.visibility=seen?'hidden':'visible'},{threshold:.3});io.observe($('result'));
+$('copy').onclick=async()=>{const r=R,txt=`${ST[S.st]?ST[S.st].n+': ':''}${JOBS[S.job][0]} jobs at ${usd(S.price)}, ${usd(S.ad)}/month in ${S.ch==='both'?`ads, ${S.sp}% Local Services and ${100-S.sp}% Search`:CH[S.ch][0]}\nAbout ${cnt(r.l)} leads, ${cnt(r.b)} booked, ${cnt(r.p)} paying${r.sm?`\nThe mix: about ${pl(r.pb,JOBL[S.job]+' job')} and ${pl(r.ps,JOBL[r.sm.k]+' job')}`:''}\nCost to win a customer: about ${near(r.c)}\nYou clear per job: ${r.sm?`about ${usd(r.ma)} on average`:`${r.m<0?'-':''}${usd(r.m)}`}\nPlan: ${PL[S.plan][0]}, ${usd(S.fee)} a month\nAfter ads, fee, parts and labor: ${r.net<0?'-':'+'}${near(r.net)} a month\nEstimate only. Results will vary.`;
+try{await navigator.clipboard.writeText(txt);$('copy').textContent='Copied'}catch(e){$('copy').textContent='Copy was blocked'}setTimeout(()=>$('copy').textContent='Copy my results',1800)};
+const start=d=>{let o=d;if(!o)try{o=JSON.parse(localStorage.getItem('leadmath'))}catch(e){}if(o&&!o.st)o={job:o.job,ch:o.ch};S=clean(o);draw()};
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
